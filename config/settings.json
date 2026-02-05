@@ -1,0 +1,31 @@
+{
+  "keywords": [
+    "crypto",
+    "cryptocurrency",
+    "blockchain",
+    "web3",
+    "defi",
+    "decentralized finance",
+    "bitcoin",
+    "ethereum",
+    "solidity",
+    "smart contract",
+    "NFT",
+    "DAO",
+    "token",
+    "trading"
+  ],
+  "search_queries": [
+    "blockchain",
+    "crypto",
+    "web3",
+    "defi",
+    "cryptocurrency"
+  ],
+  "required_filter": "remote",
+  "scrape_interval_minutes": 15,
+  "rate_limit_min_seconds": 3,
+  "rate_limit_max_seconds": 8,
+  "max_jobs_per_scrape": 50,
+  "job_retention_days": 30
+}
